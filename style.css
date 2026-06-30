@@ -1,0 +1,383 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+font-family:Poppins,sans-serif;
+
+background:linear-gradient(135deg,#ff6b9d 0%,#ee5a9a 25%,#e88fb5 50%,#d693cc 75%,#c686d7 100%);
+
+overflow-x:hidden;
+
+color:#fff;
+
+}
+
+/* HERO */
+
+.hero{
+
+height:100vh;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+text-align:center;
+
+padding:20px;
+
+}
+
+.hero h1{
+
+font-size:70px;
+
+font-family:'Great Vibes',cursive;
+
+animation:glow 2s infinite alternate,
+float 4s ease-in-out infinite,
+beat 1.2s infinite;
+
+text-shadow:
+
+0 0 15px #ff1493,
+
+0 0 40px #ff69b4;
+
+}
+
+.hero p{
+
+margin:25px;
+
+font-size:22px;
+
+max-width:700px;
+
+}
+
+.btn{
+
+padding:18px 35px;
+
+background:rgba(255,255,255,.2);
+
+-webkit-backdrop-filter:blur(15px);
+
+backdrop-filter:blur(15px);
+
+border:2px solid rgba(255,255,255,.5);
+
+border-radius:50px;
+
+color:white;
+
+text-decoration:none;
+
+box-shadow:0 0 20px rgba(255,20,147,.5);
+
+transition:.4s;
+
+}
+
+.btn:hover{
+
+transform:scale(1.1);
+
+box-shadow:0 0 35px #ff1493;
+
+}
+
+/* LOVE */
+
+.love{
+
+display:flex;
+
+justify-content:center;
+
+padding:60px 20px;
+
+}
+
+pre{
+
+font-size:18px;
+
+color:#ff69b4;
+
+text-shadow:0 0 10px #ff1493;
+
+animation:float 5s infinite;
+
+}
+
+/* PHOTO */
+
+.photo{
+
+padding:80px 20px;
+
+text-align:center;
+
+}
+
+.polaroid{
+
+display:inline-block;
+
+padding:15px;
+
+background:white;
+
+border-radius:10px;
+
+transform:rotate(-3deg);
+
+box-shadow:0 20px 40px rgba(0,0,0,.25);
+
+transition:.5s;
+
+}
+
+.polaroid:hover{
+
+transform:rotate(0deg) scale(1.05);
+
+box-shadow:0 0 40px #ff1493;
+
+}
+
+.polaroid img{
+
+width:350px;
+
+max-width:100%;
+
+border-radius:6px;
+
+display:block;
+
+}
+
+.photo p{
+
+margin-top:35px;
+
+font-size:20px;
+
+color:white;
+
+}
+
+/* LETTER */
+
+.letter{
+
+width:90%;
+
+max-width:850px;
+
+margin:70px auto;
+
+padding:40px;
+
+background:rgba(255,255,255,.15);
+
+-webkit-backdrop-filter:blur(15px);
+
+backdrop-filter:blur(15px);
+
+border-radius:25px;
+
+box-shadow:0 10px 35px rgba(255,255,255,.2);
+
+}
+
+.letter h2{
+
+font-size:45px;
+
+font-family:'Great Vibes';
+
+margin-bottom:20px;
+
+text-align:center;
+
+}
+
+.letter p{
+
+font-size:19px;
+
+line-height:2;
+
+}
+
+/* FOOTER */
+
+footer{
+
+padding:80px 20px;
+
+text-align:center;
+
+}
+
+footer h1{
+
+font-family:'Great Vibes';
+
+font-size:65px;
+
+animation:beat 1s infinite,
+glow 2s infinite alternate;
+
+}
+
+footer p{
+
+margin-top:30px;
+
+font-size:20px;
+
+max-width:850px;
+
+margin-inline:auto;
+
+}
+
+/* FLOATING HEARTS */
+
+.heart{
+
+position:fixed;
+
+font-size:30px;
+
+opacity:.4;
+
+animation:fly 15s linear infinite;
+
+}
+
+.h1{left:5%;animation-delay:0s;}
+.h2{left:20%;animation-delay:3s;}
+.h3{left:40%;animation-delay:5s;}
+.h4{left:60%;animation-delay:2s;}
+.h5{left:80%;animation-delay:7s;}
+.h6{left:92%;animation-delay:10s;}
+
+@keyframes fly{
+
+0%{
+
+transform:translateY(100vh);
+
+}
+
+100%{
+
+transform:translateY(-120vh);
+
+}
+
+}
+
+@keyframes glow{
+
+from{
+
+text-shadow:0 0 15px #ff1493;
+
+}
+
+to{
+
+text-shadow:
+
+0 0 25px #ff1493,
+
+0 0 60px white,
+
+0 0 90px #ff69b4;
+
+}
+
+}
+
+@keyframes float{
+
+0%,100%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-15px);
+
+}
+
+}
+
+@keyframes beat{
+
+0%,100%{
+
+transform:scale(1);
+
+}
+
+50%{
+
+transform:scale(1.08);
+
+}
+
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.hero h1{
+
+font-size:50px;
+
+}
+
+pre{
+
+font-size:11px;
+
+}
+
+footer h1{
+
+font-size:45px;
+
+}
+
+.letter{
+
+padding:25px;
+
+}
+
+.photo p{
+
+font-size:18px;
+
+}
+
+}
